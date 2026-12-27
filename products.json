@@ -1,7 +1,72 @@
 [
   {
     "id": 1,
-    "name": "shoe",
-    "price": 50000
+    "name": "iPhone 15 Pro",
+    "description": "Brand new iPhone with good camera and strong battery",
+    "categories": ["phone"],
+    "brand": "Apple",
+    "size": "6.1 inch",
+    "colour": "Black",
+    "price": 570000,
+    "currency": "NGN",
+    "quantity": 50,
+    "location": "Port Harcourt, Nigeria",
+    "createdAt": "2026-12-27T18:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Zara Sneakers",
+    "description": "Comfortable white sneakers for everyday wear",
+    "categories": ["shoes"],
+    "brand": "Zara",
+    "size": "42",
+    "colour": "White",
+    "price": 85000,
+    "currency": "NGN",
+    "quantity": 100,
+    "location": "Port Harcourt, Nigeria",
+    "createdAt": "2026-12-27T18:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "Louis Vuitton Bag",
+    "description": "Luxury designer handbag",
+    "categories": ["bag"],
+    "brand": "Louis Vuitton",
+    "size": "Medium",
+    "colour": "Brown",
+    "price": 1500000,
+    "currency": "NGN",
+    "quantity": 30,
+    "location": "Port Harcourt, Nigeria",
+    "createdAt": "2026-12-27T18:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "name": "HP Pavilion Laptop",
+    "description": "Fast laptop for school and work",
+    "categories": ["laptop"],
+    "brand": "HP",
+    "size": "15.6 inch",
+    "colour": "Silver",
+    "price": 650000,
+    "currency": "NGN",
+    "quantity": 40,
+    "location": "Port Harcourt, Nigeria",
+    "createdAt": "2026-12-27T18:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "name": "Bugatti Chiron",
+    "description": "Luxury super car with very fast engine",
+    "categories": ["car"],
+    "brand": "Bugatti",
+    "size": "Full size",
+    "colour": "Blue",
+    "price": 4500000000,
+    "currency": "NGN",
+    "quantity": 5,
+    "location": "Port Harcourt, Nigeria",
+    "createdAt": "2026-12-27T18:00:00.000Z"
   }
 ]
